@@ -1,2 +1,2 @@
 # pango
-an experimental microvm to 
+an experimental microvm.
